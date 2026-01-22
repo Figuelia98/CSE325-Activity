@@ -3983,11 +3983,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Ya'SinFiguelia\\OneDrive - Spoon Consulting Ltd\\Documents\\Dev\\CSE325\\Project\\Activity\\MvcMovie.csproj",
+      "projectUniqueName": "C:\\Users\\Ya'SinFiguelia\\OneDrive - Spoon Consulting Ltd\\Documents\\Dev\\CSE325\\Project\\Activity\\CSE325-Activity\\MvcMovie.csproj",
       "projectName": "MvcMovie",
-      "projectPath": "C:\\Users\\Ya'SinFiguelia\\OneDrive - Spoon Consulting Ltd\\Documents\\Dev\\CSE325\\Project\\Activity\\MvcMovie.csproj",
+      "projectPath": "C:\\Users\\Ya'SinFiguelia\\OneDrive - Spoon Consulting Ltd\\Documents\\Dev\\CSE325\\Project\\Activity\\CSE325-Activity\\MvcMovie.csproj",
       "packagesPath": "C:\\Users\\Ya'SinFiguelia\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Ya'SinFiguelia\\OneDrive - Spoon Consulting Ltd\\Documents\\Dev\\CSE325\\Project\\Activity\\obj\\",
+      "outputPath": "C:\\Users\\Ya'SinFiguelia\\OneDrive - Spoon Consulting Ltd\\Documents\\Dev\\CSE325\\Project\\Activity\\CSE325-Activity\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Ya'SinFiguelia\\AppData\\Roaming\\NuGet\\NuGet.Config"

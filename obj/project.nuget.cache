@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "wQiYy8x7vEM=",
+  "dgSpecHash": "WtBhYDn7JtI=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Ya'SinFiguelia\\OneDrive - Spoon Consulting Ltd\\Documents\\Dev\\CSE325\\Project\\Activity\\MvcMovie.csproj",
+  "projectFilePath": "C:\\Users\\Ya'SinFiguelia\\OneDrive - Spoon Consulting Ltd\\Documents\\Dev\\CSE325\\Project\\Activity\\CSE325-Activity\\MvcMovie.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Ya'SinFiguelia\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\Ya'SinFiguelia\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",
